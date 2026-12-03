@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build output
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env*
+!.env.example
+
+# Testing and eval outputs
+coverage/
+playwright-report/
+test-results/
+tests/eval/out/
+
+# OS
+.DS_Store
+
+# Prisma generated client
+src/generated/

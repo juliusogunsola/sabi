@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+pnpm-lock.yaml
+AGENTS.md
+docs/prd/
+.agents/
+src/generated/

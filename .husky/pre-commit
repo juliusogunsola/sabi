@@ -1,0 +1,2 @@
+pnpm secrets:scan
+pnpm lint
