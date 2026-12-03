@@ -1,0 +1,11 @@
+// Database URL lives in prisma.config.ts (Prisma 7).
+// Models are added per PRD slice, each with its own migration.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
