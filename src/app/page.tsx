@@ -6,7 +6,7 @@ export default function HomePage() {
     <div className="flex min-h-screen flex-col bg-white text-neutral-950">
       <SiteHeader />
       <main className="flex flex-1 items-center justify-center px-6 py-16">
-        <section className="w-full max-w-xl text-center">
+        <section className="w-full max-w-3xl text-center">
           <h1 className="text-4xl leading-tight font-bold tracking-tight">
             Course answers with real APA sources
           </h1>
