@@ -6,11 +6,11 @@ export default function HomePage() {
     <div className="flex min-h-screen flex-col bg-white text-neutral-950">
       <SiteHeader />
       <main className="flex flex-1 items-center justify-center px-6 py-16">
-        <section className="w-full max-w-xl">
+        <section className="w-full max-w-xl text-center">
           <h1 className="text-4xl leading-tight font-bold tracking-tight">
             Course answers with real APA sources
           </h1>
-          <p className="mt-4 text-base text-neutral-800">
+          <p className="mx-auto mt-4 max-w-sm text-base text-neutral-800">
             Built for Nigerian undergraduates to study faster and cite with
             confidence.
           </p>
